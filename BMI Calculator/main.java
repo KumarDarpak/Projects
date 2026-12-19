@@ -95,6 +95,7 @@ class main {
         } else if (whichConvertor.equals("Metric")) {
             calculatedResult = (weight / height * height) * 10_000;
         }
+        // returning the calc
         return calculatedResult;
     }
 
